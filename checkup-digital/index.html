@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Check-up Digital Beto Oliveira Personal Trainer. Conheça seu nível habitual de atividade física."
+  >
+
+  <title>Check-up Digital | Beto Oliveira Personal Trainer</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <img
+        class="brand-logo"
+        src="assets/banner-beto-oliveira.jpeg"
+        alt="Beto Oliveira Personal Trainer"
+      >
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="intro" class="intro-section">
+      <span class="eyebrow">CHECK-UP DIGITAL</span>
+
+      <h1>Você é fisicamente ativo?</h1>
+
+      <p>
+        Descubra como está seu nível habitual de atividade física
+        por meio de um questionário simples e gratuito.
+      </p>
+
+      <p class="intro-note">
+        Para adultos a partir de 18 anos.
+        Resultado educativo e imediato.
+      </p>
+
+      <button id="start-button" type="button">
+        Começar meu Check-up
+      </button>
+    </section>
+
+    <section id="questionnaire" class="questionnaire-section" hidden>
+
+      <div class="progress-area">
+        <span id="progress-text">Pergunta 1</span>
+
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <div id="question-content">
+        <!-- As perguntas serão inseridas pelo JavaScript. -->
+      </div>
+
+      <div class="navigation-buttons">
+        <button id="back-button" type="button">
+          Voltar
+        </button>
+
+        <button id="next-button" type="button">
+          Próxima
+        </button>
+      </div>
+
+    </section>
+
+    <section id="results" class="results-section" hidden>
+      <div id="results-content">
+        <!-- O resultado será inserido pelo JavaScript. -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Beto Oliveira Personal Trainer
+    </p>
+    <p>
+      Informação, movimento e qualidade de vida.
+    </p>
+  </footer>
+
+<script src="js/questions.js"></script>
+<script src="js/classification.js"></script>
+<script src="js/results.js"></script>
+<script src="js/navigation.js"></script>
+
+</body>
+</html>
