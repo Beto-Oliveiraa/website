@@ -2,277 +2,886 @@
 <!-- index.html — Single-page landing for Beto Oliveira Personal Trainer.
      Static, no JS. Styles in css/style.css; photos go in assets/img/ (see README.md). -->
 <html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beto Oliveira | Personal Trainer — Zona Sul e Niterói</title>
-  <meta name="description" content="Avaliação física, treinamento personalizado e acompanhamento profissional presencial, em condomínio, academia ou online. Zona Sul do Rio e Niterói.">
-  <link rel="icon" href="assets/favicon.webp" type="image/webp">
+  <meta name="description"
+    content="Avaliação física, treinamento personalizado e acompanhamento profissional presencial, em condomínio, residâncias e ar livre, academia ou online. Zona Sul do Rio e Niterói.">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<!-- Icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-chevron-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
-  <symbol id="i-chevron-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3"/></symbol>
-  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
-  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 21h8M12 16v5"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.7A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
-  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-6M11 20V9M17 20V4M3 20h18"/></symbol>
-  <symbol id="i-run" viewBox="0 0 24 24"><circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2 1 4M11 15l-1-5 4-1 2 4 3 1M10 10L7 12"/></symbol>
-  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M5 10l7-1 7 1M9 21l3-7 3 7"/></symbol>
-  <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 19c-4 0-7-3-8-7 3 0 5 1 6 3M12 19c4 0 7-3 8-7-3 0-5 1-6 3M12 19c-2-2-3-5 0-12 3 7 2 10 0 12z"/></symbol>
-  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-scale" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9a4 4 0 018 0M12 9l2-2"/></symbol>
-  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h6"/></symbol>
-  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
-  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></symbol>
-  <symbol id="i-shoe" viewBox="0 0 24 24"><path d="M3 16v-3l5-2 2 2 4 1 7 3v2H3zM8 11l1-4"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
-  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></symbol>
-  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 118.3 19L4 20z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l.8-1.500-2-1-.8.800c-1-.5-1.800-1.300-2.300-2.300l.8-.8-1-2z"/></symbol>
-  <symbol id="i-linkedin" viewBox="4 3 40 40"><path d="M21,33.6h4v-6.4c0-1.7,0.3-3.3,2.4-3.3c2.1,0,2.1,1.9,2.1,3.4v6.3h4 v-7.1c0-3.5-0.8-6.2-4.8-6.2c-2,0-3.3,1.1-3.8,2.1h-0.1v-1.8H21V33.6z M16.4,14.1c-1.3,0-2.3,1-2.3,2.3c0,1.3,1,2.3,2.3,2.3 c1.3,0,2.3-1,2.3-2.3C18.8,15.2,17.7,14.1,16.4,14.1L16.4,14.1z M14.4,33.6h4v-13h-4V33.6z M9.8,40c-1,0-1.8-0.8-1.8-1.8V9.8 C8,8.8,8.8,8,9.8,8h28.5c1,0,1.8,0.8,1.8,1.8v28.5c0,1-0.8,1.8-1.8,1.8H9.8z"/></symbol>
-</svg>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M3 10h18M8 3v4M16 3v4M8 14h3" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-chevron-l" viewBox="0 0 24 24">
+      <path d="M15 6l-6 6 6 6" />
+    </symbol>
+    <symbol id="i-chevron-r" viewBox="0 0 24 24">
+      <path d="M9 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </symbol>
+    <symbol id="i-building" viewBox="0 0 24 24">
+      <path d="M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3" />
+    </symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24">
+      <path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12" />
+    </symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 21h8M12 16v5" />
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.7A4.5 4.5 0 0120 9c0 6-8 11-8 11z" />
+    </symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24">
+      <path d="M5 20v-6M11 20V9M17 20V4M3 20h18" />
+    </symbol>
+    <symbol id="i-run" viewBox="0 0 24 24">
+      <circle cx="14" cy="4.5" r="2" />
+      <path d="M8 21l3-6 3 2 1 4M11 15l-1-5 4-1 2 4 3 1M10 10L7 12" />
+    </symbol>
+    <symbol id="i-person" viewBox="0 0 24 24">
+      <circle cx="12" cy="4.5" r="2" />
+      <path d="M12 7v7M5 10l7-1 7 1M9 21l3-7 3 7" />
+    </symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24">
+      <path d="M12 19c-4 0-7-3-8-7 3 0 5 1 6 3M12 19c4 0 7-3 8-7-3 0-5 1-6 3M12 19c-2-2-3-5 0-12 3 7 2 10 0 12z" />
+    </symbol>
+    <symbol id="i-award" viewBox="0 0 24 24">
+      <circle cx="12" cy="9" r="5" />
+      <path d="M9 13.5L8 21l4-2 4 2-1-7.5" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="16" height="16" rx="3" />
+      <path d="M8 9a4 4 0 018 0M12 9l2-2" />
+    </symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24">
+      <rect x="5" y="4" width="14" height="17" rx="2" />
+      <path d="M9 4h6v3H9zM9 12h6M9 16h6" />
+    </symbol>
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1" />
+    </symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24">
+      <path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5" />
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6" />
+    </symbol>
+    <symbol id="i-shoe" viewBox="0 0 24 24">
+      <path d="M3 16v-3l5-2 2 2 4 1 7 3v2H3zM8 11l1-4" />
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r=".6" />
+    </symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24">
+      <rect x="2" y="5" width="20" height="14" rx="4" />
+      <path d="M10 9l5 3-5 3z" />
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M4 20l1.3-4.2A8 8 0 118.3 19L4 20z" />
+      <path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l.8-1.500-2-1-.8.800c-1-.5-1.800-1.300-2.300-2.300l.8-.8-1-2z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="4 3 40 40">
+      <path
+        d="M21,33.6h4v-6.4c0-1.7,0.3-3.3,2.4-3.3c2.1,0,2.1,1.9,2.1,3.4v6.3h4 v-7.1c0-3.5-0.8-6.2-4.8-6.2c-2,0-3.3,1.1-3.8,2.1h-0.1v-1.8H21V33.6z M16.4,14.1c-1.3,0-2.3,1-2.3,2.3c0,1.3,1,2.3,2.3,2.3 c1.3,0,2.3-1,2.3-2.3C18.8,15.2,17.7,14.1,16.4,14.1L16.4,14.1z M14.4,33.6h4v-13h-4V33.6z M9.8,40c-1,0-1.8-0.8-1.8-1.8V9.8 C8,8.8,8.8,8,9.8,8h28.5c1,0,1.8,0.8,1.8,1.8v28.5c0,1-0.8,1.8-1.8,1.8H9.8z" />
+    </symbol>
+  </svg>
 
-<!-- ===== Header ===== -->
-<header class="header">
-  <div class="container header__inner">
-    <a href="#inicio" class="logo" aria-label="Beto Oliveira Personal Trainer">
-      <img src="assets/img/logo.webp" alt="Beto Oliveira Personal Trainer" class="logo__img" width="800" height="213">
-    </a>
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Beto Oliveira Personal Trainer">
+        <img src="assets/img/logo-beto-oliveira.jpeg" alt="Beto Oliveira Personal Trainer" class="logo__img" width="1600" height="533">
+      </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
-    <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span><span></span><span></span></label>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+      <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span><span></span><span></span></label>
 
-    <nav class="nav" aria-label="Principal">
-      <ul>
-        <li><a href="#inicio" class="active">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#programas">Programas</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#depoimentos">Depoimentos</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio" class="active">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
 
-    <a href="#contato" class="btn btn--sm"><svg class="icon"><use href="#i-calendar"/></svg> Agendar avaliação <svg class="icon"><use href="#i-arrow"/></svg></a>
-  </div>
-</header>
-
-<main>
-
-<!-- ===== Hero ===== -->
-<section id="inicio" class="hero">
-  <div class="hero__bg photo" role="img" aria-label="Beto Oliveira com vista para o Rio de Janeiro"></div>
-  <div class="container hero__content">
-    <p class="eyebrow">Saúde · Performance · Longevidade</p>
-    <h1>Seu treino precisa se adaptar a você <span class="hl">não o contrário.</span></h1>
-    <p class="hero__lead">Avaliação, treinamento personalizado e acompanhamento profissional para você viver com mais saúde, disposição e resultado.</p>
-
-    <ul class="hero__modes">
-      <li><svg class="icon"><use href="#i-pin"/></svg><strong>Presencial</strong><span>Zona Sul e Niterói</span></li>
-      <li><svg class="icon"><use href="#i-building"/></svg><strong>Condomínio</strong><span>No seu prédio</span></li>
-      <li><svg class="icon"><use href="#i-dumbbell"/></svg><strong>Academia</strong><span>Proquality e outras</span></li>
-      <li><svg class="icon"><use href="#i-monitor"/></svg><strong>Online</strong><span>MFITPERSONAL</span></li>
-      <li><svg class="icon"><use href="#i-repeat"/></svg><strong>Híbrido</strong><span>Flexibilidade</span></li>
-    </ul>
-
-    <a href="#contato" class="btn"><svg class="icon"><use href="#i-calendar"/></svg> Quero fazer minha avaliação <svg class="icon"><use href="#i-arrow"/></svg></a>
-    <p class="hero__cref">Professor de Educação Física | CREF 054492-G/RJ</p>
-  </div>
-  <p class="hero__tag" aria-hidden="true">Treino para a vida real!</p>
-</section>
-
-<!-- ===== Focus strip ===== -->
-<section class="focus" aria-label="Focos de treino">
-  <div class="container">
-    <ul>
-      <li><svg class="icon"><use href="#i-heart"/></svg><div><strong>Emagrecimento</strong><span>com saúde</span></div></li>
-      <li><svg class="icon"><use href="#i-bars"/></svg><div><strong>Força</strong><span>e hipertrofia</span></div></li>
-      <li><svg class="icon"><use href="#i-run"/></svg><div><strong>Condicionamento</strong><span>cardiovascular</span></div></li>
-      <li><svg class="icon"><use href="#i-person"/></svg><div><strong>Mobilidade</strong><span>e qualidade de vida</span></div></li>
-      <li><svg class="icon"><use href="#i-lotus"/></svg><div><strong>Longevidade</strong><span>30+, 40+, 50+ e 60+</span></div></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===== About ===== -->
-<section id="sobre" class="about">
-  <div class="about__grid">
-    <div class="about__photo photo" role="img" aria-label="Retrato de Beto Oliveira"></div>
-    <div class="about__text">
-      <p class="eyebrow">Sobre mim</p>
-      <h2>Beto Oliveira<br>Personal Trainer</h2>
-      <p>Profissional de Educação Física, com formação em Licenciatura e Bacharelado há mais de 15 anos de atuação na área. Personal Trainer com experiência em treinamento personalizado, treinamento de força, treinamento funcional, condicionamento físico e promoção da saúde e qualidade de vida.</p><p>Especialista em Treinamento Funcional, com formação complementar em fisiologia do exercício, avaliação física, treinamento para diferentes faixas etárias e preparação para corrida.</p><p>Atua no planejamento e na prescrição individualizada de exercícios físicos, considerando os objetivos, o nível de condicionamento e as necessidades de cada aluno, com foco na evolução progressiva, na autonomia funcional e na qualidade de vida.</p>
-      <a href="#sobre" class="btn btn--sm">Conheça minha história <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIk2VhYaGE5fACht6byBJK58BjP2Q5g4dCSomkFsCc8m4N1g/viewform?usp=header"
+        class="btn btn--sm" target="_blank" rel="noopener"><svg class="icon">
+          <use href="#i-calendar" />
+        </svg> Agendar avaliação <svg class="icon">
+          <use href="#i-arrow" />
+        </svg></a>
     </div>
-    <ul class="about__list">
-      <li><svg class="icon"><use href="#i-award"/></svg>Formação e certificações</li>
-      <li><svg class="icon"><use href="#i-clock"/></svg>Experiência desde 2007</li>
-      <li><svg class="icon"><use href="#i-scale"/></svg>Avaliação física e bioimpedância</li>
-      <li><svg class="icon"><use href="#i-clipboard"/></svg>Programas personalizados</li>
-      <li><svg class="icon"><use href="#i-pin"/></svg>Atendimento em Zona Sul e Niterói</li>
-    </ul>
-  </div>
-</section>
+  </header>
 
-<!-- ===== Method ===== -->
-<section id="metodo" class="method">
-  <div class="container">
-    <span class="eyebrow">Meu método</span>
-    <h2 class="section-title">Da avaliação à <span class="hl">evolução</span></h2>
-    <p class="method__sub">Um processo completo, individualizado e baseado em evidências.</p>
+  <main>
 
-    <ul class="steps">
-      <li class="step"><span class="step__num">01</span><svg class="icon"><use href="#i-clipboard"/></svg><h3>AVALIAR</h3><p>Bioimpedância, medidas, histórico e testes funcionais.</p></li>
-      <li class="sep" aria-hidden="true"><svg class="icon"><use href="#i-chevron-r"/></svg></li>
-      <li class="step"><span class="step__num">02</span><svg class="icon"><use href="#i-target"/></svg><h3>PLANEJAR</h3><p>Prescrição individualizada com foco nos seus objetivos.</p></li>
-      <li class="sep" aria-hidden="true"><svg class="icon"><use href="#i-chevron-r"/></svg></li>
-      <li class="step"><span class="step__num">03</span><svg class="icon"><use href="#i-dumbbell"/></svg><h3>TREINAR</h3><p>Sessões presenciais, online, condomínio ou academia.</p></li>
-      <li class="sep" aria-hidden="true"><svg class="icon"><use href="#i-chevron-r"/></svg></li>
-      <li class="step"><span class="step__num">04</span><svg class="icon"><use href="#i-bars"/></svg><h3>ACOMPANHAR</h3><p>App MFITPERSONAL, evolução e ajustes constantes.</p></li>
-      <li class="sep" aria-hidden="true"><svg class="icon"><use href="#i-chevron-r"/></svg></li>
-      <li class="step"><span class="step__num">05</span><svg class="icon"><use href="#i-repeat"/></svg><h3>REAVALIAR</h3><p>Comparação de resultados e novos desafios.</p></li>
-    </ul>
-  </div>
-</section>
+    <!-- ===== Hero ===== -->
+    <section id="inicio" class="hero">
+      <div class="hero__bg photo" role="img" aria-label="Vista noturna do Rio de Janeiro"></div>
+      <div class="container hero__content">
+        <p class="eyebrow">Saúde · Performance · Longevidade</p>
+        <h1>Seu treino precisa se adaptar a você <span class="hl">não o contrário.</span></h1>
+        <p class="hero__lead">Avaliação, treinamento personalizado e acompanhamento profissional para você viver com
+          mais saúde, disposição e resultado.</p>
 
-<!-- ===== Audience ===== -->
-<section id="publico" class="audience">
-  <div class="container">
-    <div class="section-head">
-      <h2>Para quem é o meu treinamento?</h2>
-      <a href="#programas" class="link-more">Ver todos os programas <svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="cards-6">
-      <article class="audience-card"><div class="photo" role="img" aria-label="Adultos 30+"><img src="assets/img/treino30mais.webp"></div><div><strong>Adultos 30+</strong><span>Saúde, disposição e qualidade de vida</span></div></article>
-      <article class="audience-card"><div class="photo" role="img" aria-label="Adultos 40+"><img src="assets/img/treino40mais.webp"></div><div><strong>Adultos 40+</strong><span>Força, energia e prevenção</span></div></article>
-      <article class="audience-card"><div class="photo" role="img" aria-label="50+ e 60+"><img src="assets/img/treino60mais.webp"></div><div><strong>50+ e 60+</strong><span>Autonomia, mobilidade e longevidade</span></div></article>
-      <article class="audience-card"><div class="photo" role="img" aria-label="Mulheres"><img src="assets/img/treinomulher.webp"></div><div><strong>Mulheres</strong><span>Emagrecimento, força, menopausa e bem-estar</span></div></article>
-      <article class="audience-card"><div class="photo" role="img" aria-label="Condomínios"><img src="assets/img/treinocondominios.webp"></div><div><strong>Condomínios</strong><span>Avaliações e treinos no seu prédio</span></div></article>
-      <article class="audience-card"><div class="photo" role="img" aria-label="Online"><img src="assets/img/treinoonline.webp"></div><div><strong>Online</strong><span>Treine de onde estiver com acompanhamento</span></div></article>
-    </div>
-  </div>
-</section>
+        <ul class="hero__modes">
+          <li><svg class="icon">
+              <use href="#i-pin" />
+            </svg><strong>Presencial</strong><span>Zona Sul e Niterói</span></li>
+          <li><svg class="icon">
+              <use href="#i-building" />
+            </svg><strong>Condomínio</strong><span>No seu prédio</span></li>
+          <li><svg class="icon">
+              <use href="#i-dumbbell" />
+            </svg><strong>Academia</strong><span>Proquality e outras</span></li>
+          <li><svg class="icon">
+              <use href="#i-monitor" />
+            </svg><strong>Online</strong><span>MFITPERSONAL</span></li>
+          <li><svg class="icon">
+              <use href="#i-repeat" />
+            </svg><strong>Híbrido</strong><span>Flexibilidade</span></li>
+        </ul>
 
-<!-- ===== Services ===== -->
-<section id="servicos" class="services">
-  <div class="container">
-    <div class="services__inner">
-      <span class="eyebrow">Meus serviços</span>
-      <h2 class="section-title">Treinamento <span class="hl">personalizado</span></h2>
-      <div class="cards-services">
-        <article class="service-card"><svg class="icon"><use href="#i-dumbbell"/></svg><strong>Aula personal</strong><span>Presencial, dupla ou small group.</span></article>
-        <article class="service-card"><svg class="icon"><use href="#i-home"/></svg><strong>Condomínio</strong><span>Para moradores e síndicos.</span></article>
-        <article class="service-card"><svg class="icon"><use href="#i-shoe"/></svg><strong>Treino em academia</strong><span>Proquality, Leblon e outras.</span></article>
-        <article class="service-card"><svg class="icon"><use href="#i-monitor"/></svg><strong>Treino online</strong><span>MFITPERSONAL.</span></article>
-        <article class="service-card"><svg class="icon"><use href="#i-clipboard"/></svg><strong>Avaliação física</strong><span>Bioimpedância, medidas e testes.</span></article>
-        <article class="service-card"><svg class="icon"><use href="#i-run"/></svg><strong>Assessoria de corrida</strong><span>Da caminhada ao seu próximo desafio.</span></article>
+        <a href="#checkup-digital"
+          class="btn" target="_blank" rel="noopener"><svg class="icon">
+            <use href="#i-calendar" />
+          </svg> CONHECER MEU NÍVEL DE APTIDÃO <svg class="icon">
+            <use href="#i-arrow" />
+          </svg></a>
+        <p class="hero__cref">Professor de Educação Física | CREF 054492-G/RJ</p>
       </div>
-    </div>
-  </div>
-</section>
+      <p class="hero__tag" aria-hidden="true">Treino para a vida real!</p>
+    </section>
 
-<!-- ===== Programs ===== -->
-<section id="programas" class="programs">
-  <div class="container">
-    <div class="section-head">
-      <h2>Programas em destaque</h2>
-      <a href="#programas" class="link-more">Ver todos os programas <svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="cards-4">
-      <article class="program-card"><div class="photo" role="img" aria-label="Além do abdômen"><img src="assets/img/programasdestaque/alemdoabd.webp"></div><div class="program-card__body"><h3>Além do abdômen</h3><p>Desafio 21 dias para mais força e definição.</p><details><summary>Saiba mais</summary><p>Um programa voltado à redução da circunferência abdominal, melhora do condicionamento físico e fortalecimento do core. Além dos benefícios estéticos, a proposta é contribuir para a saúde metabólica e ajudar a reduzir fatores de risco associados ao excesso de gordura abdominal, como diabetes tipo 2, hipertensão arterial e doenças cardiovasculares.</p><p>Mais saúde, disposição e confiança para cuidar do seu corpo.</p></details></div></article>
-      <article class="program-card"><div class="photo" role="img" aria-label="Treino em casa"><img src="assets/img/programasdestaque/treinocasa.webp"></div><div class="program-card__body"><h3>Treino em casa</h3><p>4 treinos semanais, de 20 a 30 minutos.</p><details><summary>Saiba mais</summary><p>Sua rotina é corrida e falta tempo para frequentar uma academia? Com quatro sessões semanais de 20 a 30 minutos, você pode desenvolver força, resistência e condicionamento físico sem sair de casa.</p><p>Treinos planejados, orientação profissional e praticidade para manter sua saúde em movimento.</p><p>Seu tempo é precioso. Sua saúde também!</p></details></div></article>
-      <article class="program-card"><div class="photo" role="img" aria-label="Movimente-se 50+"><img src="assets/img/programasdestaque/movimento50.webp"></div><div class="program-card__body"><h3>Movimente-se 50+</h3><p>Mais autonomia e qualidade de vida.</p><details><summary>Saiba mais</summary><p>Um programa de exercícios voltado à manutenção da capacidade funcional, fortalecimento muscular e preservação da saúde óssea. O treinamento regular pode contribuir para desacelerar a perda de massa óssea associada à osteopenia, combater a sarcopenia (perda de massa e força muscular) e melhorar o equilíbrio, ajudando a reduzir o risco de quedas.</p><p>Invista no seu presente e potencialize sua autonomia, saúde e qualidade de vida nos próximos anos.</p></details></div></article>
-      <article class="program-card"><div class="photo" role="img" aria-label="Treinamento cardiovascular"><img src="assets/img/programasdestaque/treinocard.webp"></div><div class="program-card__body"><h3>Treinamento cardiovascular</h3><p>Da base ao seu próximo desafio.</p><details><summary>Saiba mais</summary><p>Saiba como está sua aptidão cardiorrespiratória por meio de avaliação e testes específicos, como o teste de esforço em esteira, quando indicado. Com base nos resultados, é possível orientar e ajustar seu treinamento, estabelecer metas e evoluir com mais segurança e planejamento.</p><p>Conheça seu nível de condicionamento. Supere suas próximas etapas com saúde!</p></details></div></article>
-    </div>
-  </div>
-</section>
+    <!-- ===== Focus strip ===== -->
+    <section class="focus" aria-label="Focos de treino">
+      <div class="container">
+        <ul>
+          <li><svg class="icon">
+              <use href="#i-heart" />
+            </svg>
+            <div><strong>Emagrecimento</strong><span>com saúde</span></div>
+          </li>
+          <li><svg class="icon">
+              <use href="#i-bars" />
+            </svg>
+            <div><strong>Força</strong><span>e hipertrofia</span></div>
+          </li>
+          <li><svg class="icon">
+              <use href="#i-run" />
+            </svg>
+            <div><strong>Condicionamento</strong><span>cardiovascular</span></div>
+          </li>
+          <li><svg class="icon">
+              <use href="#i-person" />
+            </svg>
+            <div><strong>Mobilidade</strong><span>e qualidade de vida</span></div>
+          </li>
+          <li><svg class="icon">
+              <use href="#i-lotus" />
+            </svg>
+            <div><strong>Longevidade</strong><span>30+, 40+, 50+ e 60+</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-<!-- ===== Testimonials ===== -->
-<section id="depoimentos" class="bo-reviews">
-  <div class="bo-reviews-container">
-    <span class="bo-reviews-eyebrow">EXPERIÊNCIAS REAIS · AVALIAÇÕES NO GOOGLE</span><h2>Confiança construída a cada treino.</h2><p class="bo-reviews-intro">Orientação, dedicação e treinamento individualizado: veja o que os alunos destacam sobre meu trabalho.</p>
-      <div class="bo-reviews-track">
-      <article class="bo-review-card"><div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div><h3>Conhecimento técnico</h3><p class="bo-review-text">“Excelentes orientações sobre qual plano executar para diferentes objetivos, enfim, um grande profissional.”</p><div class="bo-review-author">Mario Cunha</div><div class="bo-review-source">Avaliação publicada no Google</div></article>
-      <article class="bo-review-card"><div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div><h3>Evolução e treinamento individualizado</h3><p class="bo-review-text">“Em menos de 2 meses me condicionou e consegui realizar minha primeira corrida de 5km.”</p><div class="bo-review-author">Glauci Filardi</div><div class="bo-review-source">Avaliação publicada no Google</div></article>
-      <article class="bo-review-card"><div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div><h3>Atenção e dedicação</h3><p class="bo-review-text">“Beto é um ótimo profissional. Nunca gostei de academia, mas ele me dá a ajuda necessária para ir. Calmo, ótimas orientações e dedicado. Recomendo muito!”</p><div class="bo-review-author">Beatriz Muller</div><div class="bo-review-source">Avaliação publicada no Google</div></article>
-      <article class="bo-review-card"><div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div><h3>Qualidade do atendimento</h3><p class="bo-review-text">“Excelente profissional, com várias especializações no currículo! Atendimento em alto nível, pra quem busca performance e rendimento no esporte, ou simplesmente pra quem busca ter mais qualidade de vida.”</p><div class="bo-review-author">Douglas Pinheiro</div><div class="bo-review-source">Avaliação publicada no Google</div></article>
-    </div>
-    <div class="bo-reviews-actions">
-      <a href="https://g.page/r/CbXy1USnotP_EAE/review" class="btn btn--depoi" target="_blank" rel="noopener">VER AVALIAÇÕES NO GOOGLE <svg class="icon"><use href="#i-arrow"/></svg></a>
-      <a href="https://g.page/r/CbXy1USnotP_EAE/review" class="btn btn--depoi" target="_blank" rel="noopener">DEIXAR MINHA AVALIAÇÃO <svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div>
-    <p class="bo-reviews-disclaimer">Depoimentos reproduzidos a partir das avaliações fornecidas. Consulte o Google para acessar as publicações originais.</p>
-  </div>
-</section>
+    <!-- ===== checkup ===== -->
+    <section id="checkup-digital" class="checkup">
+      <div class="checkup__grid">
+        <div class="checkup__text">
+          <p class="eyebrow"></p>
+          <h2 class="section-title">CHECK-UP <span class="hl">DIGITAL</span> </h2>
+          <p class="eyebrow"> Descubra seu nível habitual de atividade física.</p>        
+        </div>
+        <ul class="checkup__list">
+          <li><svg class="icon">
+              <use href="#i-target" />
+            </svg>Questionário gratuito</li>
+          <li><svg class="icon">
+              <use href="#i-target" />
+            </svg>Resultado imediato</li>
+          <li><svg class="icon">
+              <use href="#i-target" />
+            </svg>Orientação para os próximos passos</li>
+        </ul>
+        <a href="#checkup-digital" class="btn" target="_blank" rel="noopener"><svg class="icon">
+            <use href="#i-clipboard" />
+            </svg> Conheça como fundiona <svg class="icon">
+              <use href="#i-arrow" />
+            </svg>
+          </a>
+      </div>
+    </section>
 
-<!-- ===== Blog ===== -->
-<section id="blog" class="blog">
-  <div class="container blog__grid">
-    <div class="blog__intro">
-      <span class="eyebrow">Blog</span>
-      <h2 class="section-title">Conteúdo para sua saúde</h2>
-      <p>Dicas, orientações e informações baseadas em ciência para você treinar melhor e viver com mais saúde.</p>
-      <a href="https://whatsapp.com/channel/0029VbCH66w7j6g4XlrVpJ3P" class="btn btn--sm">Ver todos os artigos <svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="cards-3">
-      <article class="post-card"><div class="photo" role="img" aria-label="Avaliação física"></div><div><h3>Avaliação física: por que ela é essencial?</h3><time datetime="2026-11-18">18 de novembro, 2026</time></div></article>
-      <article class="post-card"><div class="photo" role="img" aria-label="Neurociência do exercício"></div><div><h3>Movimento e neurociência do exercício</h3><time datetime="2026-11-17">17 de novembro, 2026</time></div></article>
-      <article class="post-card"><div class="photo" role="img" aria-label="Treinos domiciliares"></div><div><h3>Treinos domiciliares: resultados de verdade</h3><time datetime="2026-11-02">2 de novembro, 2026</time></div></article>
-    </div>
-  </div>
-</section>
+    <!-- ===== About ===== -->
+    <section id="sobre" class="about">
+      <div class="about__grid">
+        <div class="about__photo photo" role="img" aria-label="Retrato de Beto Oliveira"></div>
+        <div class="about__text">
+          <p class="eyebrow">Sobre mim</p>
+          <h2>Beto Oliveira<br>Personal Trainer</h2>
+          <p>Profissional de Educação Física, com formação em Licenciatura e Bacharelado há mais de 15 anos de atuação
+            na área. Personal Trainer com experiência em treinamento personalizado, treinamento de força, treinamento
+            funcional, condicionamento físico e promoção da saúde e qualidade de vida.</p>
+          <p>Especialista em Treinamento Funcional, com formação complementar em fisiologia do exercício, avaliação
+            física, treinamento para diferentes faixas etárias e preparação para corrida.</p>
+          <p>Atua no planejamento e na prescrição individualizada de exercícios físicos, considerando os objetivos, o
+            nível de condicionamento e as necessidades de cada aluno, com foco na evolução progressiva, na autonomia
+            funcional e na qualidade de vida.</p>
+        </div>
+        <ul class="about__list">
+          <li><svg class="icon">
+              <use href="#i-award" />
+            </svg>Formação e certificações</li>
+          <li><svg class="icon">
+              <use href="#i-clock" />
+            </svg>Experiência desde 2007</li>
+          <li><svg class="icon">
+              <use href="#i-scale" />
+            </svg>Avaliação física e bioimpedância</li>
+          <li><svg class="icon">
+              <use href="#i-clipboard" />
+            </svg>Programas personalizados</li>
+          <li><svg class="icon">
+              <use href="#i-pin" />
+            </svg>Atendimento em Zona Sul e Niterói</li>
+        </ul>
+      </div>
+    </section>
 
-<!-- ===== CTA ===== -->
-<section id="contato" class="cta">
-  <div class="container cta__inner">
-    <div>
-      <h2>Vamos treinar juntos?</h2>
-      <p>Dê o primeiro passo para uma vida mais saudável e ativa.</p>
+    <!-- ===== Method ===== -->
+    <section id="metodo" class="method">
+      <div class="container">
+        <span class="eyebrow">Meu método</span>
+        <h2 class="section-title">Da avaliação à <span class="hl">evolução</span></h2>
+        <p class="method__sub">Um processo completo, individualizado e baseado em evidências.</p>
+
+        <ul class="steps">
+          <li class="step"><span class="step__num">01</span><svg class="icon">
+              <use href="#i-clipboard" />
+            </svg>
+            <h3>AVALIAR</h3>
+            <p>Bioimpedância, medidas, histórico e testes funcionais.</p>
+          </li>
+          <li class="sep" aria-hidden="true"><svg class="icon">
+              <use href="#i-chevron-r" />
+            </svg></li>
+          <li class="step"><span class="step__num">02</span><svg class="icon">
+              <use href="#i-target" />
+            </svg>
+            <h3>PLANEJAR</h3>
+            <p>Prescrição individualizada com foco nos seus objetivos.</p>
+          </li>
+          <li class="sep" aria-hidden="true"><svg class="icon">
+              <use href="#i-chevron-r" />
+            </svg></li>
+          <li class="step"><span class="step__num">03</span><svg class="icon">
+              <use href="#i-dumbbell" />
+            </svg>
+            <h3>TREINAR</h3>
+            <p>Sessões presenciais, online, condomínio ou academia.</p>
+          </li>
+          <li class="sep" aria-hidden="true"><svg class="icon">
+              <use href="#i-chevron-r" />
+            </svg></li>
+          <li class="step"><span class="step__num">04</span><svg class="icon">
+              <use href="#i-bars" />
+            </svg>
+            <h3>ACOMPANHAR</h3>
+            <p>App MFITPERSONAL, evolução e ajustes constantes.</p>
+          </li>
+          <li class="sep" aria-hidden="true"><svg class="icon">
+              <use href="#i-chevron-r" />
+            </svg></li>
+          <li class="step"><span class="step__num">05</span><svg class="icon">
+              <use href="#i-repeat" />
+            </svg>
+            <h3>REAVALIAR</h3>
+            <p>Comparação de resultados e novos desafios.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Audience ===== -->
+    <section id="publico" class="audience">
+      <div class="container">
+        <div class="section-head">
+          <h2>Para quem é o meu treinamento?</h2>
+          <a href="#programas" class="link-more">Ver todos os programas <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+        <div class="cards-6">
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="Adultos 30+"><img src="assets/img/publico/treino30mais.png" alt=""></div>
+            <div><strong>Adultos 30+</strong><span>Saúde, disposição e qualidade de vida</span></div>
+          </article>
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="Adultos 40+"><img src="assets/img/publico/treino40mais.png" alt=""></div>
+            <div><strong>Adultos 40+</strong><span>Força, energia e prevenção</span></div>
+          </article>
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="50+ e 60+"><img src="assets/img/publico/treino60mais.png" alt=""></div>
+            <div><strong>50+ e 60+</strong><span>Autonomia, mobilidade e longevidade</span></div>
+          </article>
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="Mulheres"><img src="assets/img/publico/treinomulher.png" alt=""></div>
+            <div><strong>Mulheres</strong><span>Emagrecimento, força, menopausa e bem-estar</span></div>
+          </article>
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="Condomínios"><img src="assets/img/publico/treinocondominios.png" alt=""></div>
+            <div><strong>Condomínios</strong><span>Avaliações e treinos no seu prédio</span></div>
+          </article>
+          <article class="audience-card">
+            <div class="photo" role="img" aria-label="Online"><img src="assets/img/publico/treinoonline.png" alt=""></div>
+            <div><strong>Online</strong><span>Treine de onde estiver com acompanhamento</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== Programs ===== -->
+    <section id="programas" class="programs">
+      <div class="container">
+        <div class="section-head">
+          <h2>Programas em destaque</h2>
+          <a href="#programas" class="link-more">Ver todos os programas <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+        <div class="cards-4">
+          <article class="program-card">
+            <div class="photo" role="img" aria-label="Além do abdômen"><img
+                src="assets/img/programasdestaque/alemdoabd.png" alt=""></div>
+            <div class="program-card__body">
+              <h3>Além do abdômen</h3>
+              <p>Desafio 21 dias para mais força e definição.</p>
+              <details>
+                <summary>Saiba mais</summary>
+                <p>Um programa voltado à redução da circunferência abdominal, melhora do condicionamento físico e
+                  fortalecimento do core. Além dos benefícios estéticos, a proposta é contribuir para a saúde metabólica
+                  e ajudar a reduzir fatores de risco associados ao excesso de gordura abdominal, como diabetes tipo 2,
+                  hipertensão arterial e doenças cardiovasculares.</p>
+                <p>Mais saúde, disposição e confiança para cuidar do seu corpo.</p>
+              </details>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="photo" role="img" aria-label="Treino em casa"><img
+                src="assets/img/programasdestaque/treinocasa.png" alt=""></div>
+            <div class="program-card__body">
+              <h3>Treino em casa</h3>
+              <p>4 treinos semanais, de 20 a 30 minutos.</p>
+              <details>
+                <summary>Saiba mais</summary>
+                <p>Sua rotina é corrida e falta tempo para frequentar uma academia? Com quatro sessões semanais de 20 a
+                  30 minutos, você pode desenvolver força, resistência e condicionamento físico sem sair de casa.</p>
+                <p>Treinos planejados, orientação profissional e praticidade para manter sua saúde em movimento.</p>
+                <p>Seu tempo é precioso. Sua saúde também!</p>
+              </details>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="photo" role="img" aria-label="Movimente-se 50+"><img
+                src="assets/img/programasdestaque/movimento50.png" alt=""></div>
+            <div class="program-card__body">
+              <h3>Movimente-se 50+</h3>
+              <p>Mais autonomia e qualidade de vida.</p>
+              <details>
+                <summary>Saiba mais</summary>
+                <p>Um programa de exercícios voltado à manutenção da capacidade funcional, fortalecimento muscular e
+                  preservação da saúde óssea. O treinamento regular pode contribuir para desacelerar a perda de massa
+                  óssea associada à osteopenia, combater a sarcopenia (perda de massa e força muscular) e melhorar o
+                  equilíbrio, ajudando a reduzir o risco de quedas.</p>
+                <p>Invista no seu presente e potencialize sua autonomia, saúde e qualidade de vida nos próximos anos.
+                </p>
+              </details>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="photo" role="img" aria-label="Treinamento cardiovascular"><img
+                src="assets/img/programasdestaque/treinocard.png" alt=""></div>
+            <div class="program-card__body">
+              <h3>Treinamento cardiovascular</h3>
+              <p>Da base ao seu próximo desafio.</p>
+              <details>
+                <summary>Saiba mais</summary>
+                <p>Saiba como está sua aptidão cardiorrespiratória por meio de avaliação e testes específicos, como o
+                  teste de esforço em esteira, quando indicado. Com base nos resultados, é possível orientar e ajustar
+                  seu treinamento, estabelecer metas e evoluir com mais segurança e planejamento.</p>
+                <p>Conheça seu nível de condicionamento. Supere suas próximas etapas com saúde!</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Serviços ===== -->
+    <section id="servicos" class="services">
+      <div class="container">
+
+        <div class="section-head">
+          <h2>Serviços personalizados</h2>
+          <p>Encontre o formato de treinamento ideal para seus objetivos.</p>
+        </div>
+
+        <div class="cards-services">
+
+          <article class="service-card">
+            <svg class="icon">
+              <use href="#i-dumbbell" />
+            </svg>
+            <strong>Aula de Personal</strong>
+            <span>Presencial, Dupla ou Small Group.</span>
+            <a href="#contato" class="service-btn">Consultar horários</a>
+          </article>
+
+          <article class="service-card">
+            <svg class="icon">
+              <use href="#i-home" />
+            </svg>
+            <strong>Condomínios e Residências</strong>
+            <span>Atendimento personalizado em condomínios e residências.</span>
+            <a href="#contato" class="service-btn">Solicitar atendimento</a>
+          </article>
+
+          <article class="service-card">
+            <svg class="icon">
+              <use href="#i-shoe" />
+            </svg>
+            <strong>Treino em Academia</strong>
+            <span>Proquality, Leblon e outras academias.</span>
+            <a href="#contato" class="service-btn">Consultar unidades</a>
+          </article>
+
+          <article class="service-card">
+            <svg class="icon">
+              <use href="#i-clipboard" />
+            </svg>
+            <strong>Avaliação Física</strong>
+            <span>Bioimpedância, medidas e testes.</span>
+            <a href="#contato" class="service-btn">Agendar avaliação</a>
+          </article>
+
+          <article class="service-card">
+            <svg class="icon">
+              <use href="#i-run" />
+            </svg>
+            <strong>Assessoria de Corrida</strong>
+            <span>Da caminhada ao seu próximo desafio.</span>
+            <a href="#contato" class="service-btn">Conhecer assessoria</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Serviços Online ===== -->
+    <section id="servicos-online" class="online-services">
+      <div class="container">
+        <span class="eyebrow">Treinamento e acompanhamento digital</span>
+        <h2 class="section-title">
+          Sua evolução não tem <span class="hl">distância.</span>
+        </h2>
+        <p class="online-services__intro">
+          Avaliação, planejamento e acompanhamento profissional
+          para você cuidar da sua saúde onde estiver.
+        </p>
+
+        <div class="online-services__grid">
+
+          <article class="online-card">
+            <svg class="icon">
+              <use href="#i-scale" />
+            </svg>
+            <h3>Avaliação da composição corporal</h3>
+            <p>
+              Avaliação presencial ou remota, com registro,
+              análise individualizada e acompanhamento da evolução.
+            </p>
+            <span class="online-card__detail">
+              Reavaliação recomendada em 45 dias.
+            </span>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/5521998380814?text=Ol%C3%A1%2C%20quero%20conhecer%20a%20avalia%C3%A7%C3%A3o%20da%20composi%C3%A7%C3%A3o%20corporal.">
+              Conhecer avaliação
+            </a>
+          </article>
+
+          <article class="online-card">
+            <svg class="icon">
+              <use href="#i-monitor" />
+            </svg>
+            <h3>Personal Trainer Digital</h3>
+            <p>
+              Treinos individualizados, vídeos demonstrativos,
+              planejamento e acompanhamento pelo aplicativo.
+            </p>
+            <span class="online-card__detail">
+              Treine de onde estiver.
+            </span>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://client.mfitpersonal.com.br/out/signup-link/MzY5MTI=">
+              Acessar MFITPERSONAL
+            </a>
+          </article>
+
+          <article class="online-card">
+            <svg class="icon">
+              <use href="#i-repeat" />
+            </svg>
+            <h3>Acompanhamento Híbrido</h3>
+            <p>
+              Integração entre treinamento presencial,
+              orientação digital e avaliações periódicas.
+            </p>
+            <span class="online-card__detail">
+              Planejamento e acompanhamento contínuo.
+            </span>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/5521998380814?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20acompanhamento%20h%C3%ADbrido.">
+              Conhecer acompanhamento
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== Testimonials ===== -->
+    <section id="depoimentos" class="bo-reviews">
+      <div class="bo-reviews-container">
+        <span class="bo-reviews-eyebrow">EXPERIÊNCIAS REAIS · AVALIAÇÕES NO GOOGLE</span>
+        <h2>Confiança construída a cada treino.</h2>
+        <p class="bo-reviews-intro">Orientação, dedicação e treinamento individualizado: veja o que os alunos destacam
+          sobre meu trabalho.</p>
+        <div class="bo-reviews-track">
+          <article class="bo-review-card">
+            <div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div>
+            <h3>Conhecimento técnico</h3>
+            <p class="bo-review-text">“Excelentes orientações sobre qual plano executar para diferentes objetivos,
+              enfim, um grande profissional.”</p>
+            <div class="bo-review-author">Mario Cunha</div>
+            <div class="bo-review-source">Avaliação publicada no Google</div>
+          </article>
+          <article class="bo-review-card">
+            <div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div>
+            <h3>Evolução e treinamento individualizado</h3>
+            <p class="bo-review-text">“Em menos de 2 meses me condicionou e consegui realizar minha primeira corrida de
+              5km.”</p>
+            <div class="bo-review-author">Glauci Filardi</div>
+            <div class="bo-review-source">Avaliação publicada no Google</div>
+          </article>
+          <article class="bo-review-card">
+            <div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div>
+            <h3>Atenção e dedicação</h3>
+            <p class="bo-review-text">“Beto é um ótimo profissional. Nunca gostei de academia, mas ele me dá a ajuda
+              necessária para ir. Calmo, ótimas orientações e dedicado. Recomendo muito!”</p>
+            <div class="bo-review-author">Beatriz Muller</div>
+            <div class="bo-review-source">Avaliação publicada no Google</div>
+          </article>
+          <article class="bo-review-card">
+            <div class="bo-review-stars" aria-label="5 estrelas">★★★★★</div>
+            <h3>Qualidade do atendimento</h3>
+            <p class="bo-review-text">“Excelente profissional, com várias especializações no currículo! Atendimento em
+              alto nível, pra quem busca performance e rendimento no esporte, ou simplesmente pra quem busca ter mais
+              qualidade de vida.”</p>
+            <div class="bo-review-author">Douglas Pinheiro</div>
+            <div class="bo-review-source">Avaliação publicada no Google</div>
+          </article>
+        </div>
+        <div class="bo-reviews-actions">
+          <a href="https://g.page/r/CbXy1USnotP_EAE/review" class="btn btn--depoi" target="_blank" rel="noopener">VER
+            AVALIAÇÕES NO GOOGLE <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+          <a href="https://g.page/r/CbXy1USnotP_EAE/review" class="btn btn--depoi" target="_blank" rel="noopener">DEIXAR
+            MINHA AVALIAÇÃO <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+        <p class="bo-reviews-disclaimer">Depoimentos reproduzidos a partir das avaliações fornecidas. Consulte o Google
+          para acessar as publicações originais.</p>
+      </div>
+    </section>
+
+    <!-- ===== Blog ===== -->
+    <section id="blog" class="blog">
+      <div class="container blog__grid">
+        <div class="blog__intro">
+          <span class="eyebrow">Blog</span>
+          <h2 class="section-title">Conteúdo para sua saúde</h2>
+          <p>Dicas, orientações e informações baseadas em ciência para você treinar melhor e viver com mais saúde.</p>
+          <a href="https://whatsapp.com/channel/0029VbCH66w7j6g4XlrVpJ3P" class="btn btn--sm">Ver todos os artigos <svg
+              class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+        <div class="cards-3">
+          <article class="post-card">
+            <div class="photo" role="img" aria-label="Avaliação física"><img src="assets/img/blog/avaliacao-fisica.png" alt=""></div>
+            <div>
+              <h3>Avaliação física: por que ela é essencial?</h3><time datetime="2026-11-18">18 de novembro, 2026</time>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="photo" role="img" aria-label="Neurociência do exercício"><img src="assets/img/blog/neurociencia-exercicio.png" alt=""></div>
+            <div>
+              <h3>Movimento e neurociência do exercício</h3><time datetime="2026-11-17">17 de novembro, 2026</time>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="photo" role="img" aria-label="Treinos domiciliares"><img src="assets/img/blog/treino-domiciliar.png" alt=""></div>
+            <div>
+              <h3>Treinos domiciliares: resultados de verdade</h3><time datetime="2026-11-02">2 de novembro, 2026</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section id="contato" class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Vamos treinar juntos?</h2>
+          <p>Dê o primeiro passo para uma vida mais saudável e ativa.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIk2VhYaGE5fACht6byBJK58BjP2Q5g4dCSomkFsCc8m4N1g/viewform?usp=header"
+            class="btn btn--dark" target="_blank" rel="noopener"><svg class="icon">
+              <use href="#i-calendar" />
+            </svg> Avaliação Inicial gratuita <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+          <a href="https://calendar.app.google/kehM7EMW3w3Gkinj7?utm_source=chatgpt.com" class="btn btn--dark"
+            target="_blank" rel="noopener"><svg class="icon">
+              <use href="#i-dumbbell" />
+            </svg> Aula experimental <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+          <a href="https://wa.me/5521998380814" class="btn btn--dark" target="_blank" rel="noopener"><svg class="icon">
+              <use href="#i-clipboard" />
+            </svg> Agendar minha avaliação <svg class="icon">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+      </div>
+        </section> <!-- contato -->
+
+    
+<!-- ===== Newsletter ===== -->
+<section id="newsletter" class="newsletter">
+  <div class="container newsletter__inner">
+
+    <div class="newsletter__content">
+      <span class="newsletter__eyebrow">
+        CONHECIMENTO • SAÚDE • MOVIMENTO
+      </span>
+
+      <h2>Seu próximo passo para uma vida mais saudável.</h2>
+
+      <p>
+        Receba conteúdos, orientações e novidades sobre
+        treinamento, saúde, força e qualidade de vida.
+      </p>
     </div>
-    <div class="cta__actions">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIk2VhYaGE5fACht6byBJK58BjP2Q5g4dCSomkFsCc8m4N1g/viewform?usp=header" class="btn btn--dark" target="_blank" rel="noopener"><svg class="icon"><use href="#i-calendar"/></svg> Avaliação Inicial gratuita <svg class="icon"><use href="#i-arrow"/></svg></a>
-      <a href="https://calendar.app.google/kehM7EMW3w3Gkinj7?utm_source=chatgpt.com" class="btn btn--dark" target="_blank" rel="noopener"><svg class="icon"><use href="#i-dumbbell"/></svg> Aula experimental <svg class="icon"><use href="#i-arrow"/></svg></a>
-      <a href="https://wa.me/5521998380814" class="btn btn--dark" target="_blank" rel="noopener"><svg class="icon"><use href="#i-clipboard"/></svg> Agendar minha avaliação <svg class="icon"><use href="#i-arrow"/></svg></a>
-    </div> 
+
+    <form id="newsletter-form" class="newsletter__form">
+
+      <div class="newsletter__fields">
+        <input
+          type="text"
+          name="nome"
+          placeholder="Seu nome"
+          autocomplete="name"
+          required
+        >
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Seu melhor e-mail"
+          autocomplete="email"
+          required
+        >
+      </div>
+
+      <div class="newsletter__hp" aria-hidden="true">
+        <label>
+          Não preencha este campo
+          <input
+            type="text"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+          >
+        </label>
+      </div>
+
+      <label class="newsletter__consent">
+        <input
+          type="checkbox"
+          name="consentimento"
+          value="sim"
+          required
+        >
+
+        <span>
+          Aceito receber conteúdos e novidades por e-mail
+          e concordo com o tratamento dos meus dados conforme
+          a <a href="politica-de-privacidade.html" target="_blank"
+          rel="noopener">Política de Privacidade</a>.
+        </span>
+      </label>
+
+      <button type="submit" class="btn btn--primary">
+        Quero receber novidades
+      </button>
+
+      <p class="newsletter__notice">
+        Você poderá cancelar sua inscrição a qualquer momento.
+      </p>
+
+      <div
+        id="newsletter-message"
+        class="newsletter__message"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+    </form>
   </div>
 </section>
+<!-- ===== Fim Newsletter ===== -->
 
 </main>
 
-<!-- ===== Footer ===== -->
-<footer class="footer">
-  <div class="container footer__inner">
-    <a href="#inicio" class="logo" aria-label="Voltar ao topo">
-      <img src="assets/img/logo.webp" alt="Beto Oliveira Personal Trainer" class="logo__img" width="800" height="213">
-    </a>
-    <nav aria-label="Rodapé">
-      <ul>
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#programas">Programas</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#depoimentos">Depoimentos</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-    <div class="social">
-      <a href="https://www.instagram.com/beto_oliveira_personal?rpxt=MWNldTVtdm5rc2ViNw==" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon"><use href="#i-instagram"/></svg></a>
-      <a href="https://www.linkedin.com/in/luiz-roberto-da-silva-oliveira-9388641a0/" aria-label="YouTube" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg></a>
-      <a href="https://wa.me/5521998380814" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg></a>
-    </div>
-  </div>
-</footer>
 
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo" aria-label="Voltar ao topo">
+        <img src="assets/img/logo-beto-oliveira.jpeg" alt="Beto Oliveira Personal Trainer" class="logo__img" width="1600" height="533">
+      </a>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="social">
+        <a href="https://www.instagram.com/beto_oliveira_personal?rpxt=MWNldTVtdm5rc2ViNw==" aria-label="Instagram"
+          target="_blank" rel="noopener"><svg class="icon">
+            <use href="#i-instagram" />
+          </svg></a>
+        <a href="https://www.linkedin.com/in/luiz-roberto-da-silva-oliveira-9388641a0/" aria-label="YouTube"
+          target="_blank" rel="noopener"><svg class="icon">
+            <use href="#i-linkedin" />
+          </svg></a>
+        <a href="https://wa.me/5521998380814" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="icon">
+            <use href="#i-whatsapp" />
+          </svg></a>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const form = document.getElementById("newsletter-form");
+
+      if (!form) return;
+
+      const feedback = document.getElementById("newsletter-message");
+      const botao = form.querySelector('button[type="submit"]');
+
+      const URL_NEWSLETTER =
+        "https://script.google.com/macros/s/AKfycbzE4_iSVMfixoIa6r2-Z0tjXCHAeR7EE6cxPDv8e0NQSHlBYnNjrDGvyk6wNkBfU259/exec";
+
+      form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        if (!form.reportValidity()) return;
+
+        const dados = new URLSearchParams(new FormData(form));
+
+        botao.disabled = true;
+        feedback.textContent = "Enviando sua inscrição...";
+
+        try {
+
+          await fetch(URL_NEWSLETTER, {
+            method: "POST",
+            mode: "no-cors",
+            body: dados
+          });
+
+          feedback.textContent =
+            "Sua solicitação foi encaminhada. O cadastro será validado pelo sistema.";
+
+        } catch (erro) {
+
+          console.error("Erro Newsletter:", erro);
+
+          feedback.textContent =
+            "Não foi possível encaminhar sua inscrição. Tente novamente.";
+
+        } finally {
+
+          botao.disabled = false;
+
+        }
+
+      });
+
+    });
+
+
+
+  </script>
 </body>
+
 </html>
